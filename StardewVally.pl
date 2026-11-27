@@ -1,7 +1,7 @@
 /* ======================================================================
    SISTEMA DE GERENCIAMENTO AGRÍCOLA, PROGRESSÃO E TOMADA DE DECISÕES
    EM STARDEW VALLEY UTILIZANDO PROGRAMAÇÃO LÓGICA
-
+   %:- https://swish.swi-prolog.org/p/StardewVally.pl
    Linguagem: Prolog (SWI-Prolog 9.x - https://www.swi-prolog.org)
    Base de referência: Stardew Valley 1.6 (dados do material da disciplina)
 
